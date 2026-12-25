@@ -66,6 +66,12 @@
     "Images": ["https://github.com/LynxHera/launcher/blob/main/kurulumimages/image.png?raw=true","https://github.com/LynxHera/launcher/blob/main/kurulumimages/image2.png?raw=true"]
   },
   {
+    "Id": 17,
+    "Question": "MP27 (FC 27) oyunum modsuz açılıyor, MP27 ekranı gelmiyor. Oyunu Epic Games'ten aldım, ne yapmalıyım?",
+    "Answer": "Mod parametresi Epic'e değil, EA uygulamasına yazılmalıdır.\n1- Oyunu kapatın. EA uygulamasında Kütüphane > FC 27 > Gelişmiş başlatma seçenekleri bölümüne -dataPath FIFAModData yazıp kaydedin.\n2- EA uygulamasını sağ alttaki simgesinden tamamen kapatıp yeniden açın, çevrimiçi giriş yapın ve açık bırakın.\n3- Oyunu Epic'ten değil, MP Launcher'daki \"Modu Başlat\" ile açın.\nModsuz online oynamak isterseniz önce EA uygulamasına yazdığınız kodu silin.",
+    "Images": []
+  },
+  {
     "Id": 12,
     "Question": "MP Launcher kütüphane kısmında MP26 ve diğer MP modlarım görünmüyor, ne yapmalıyım?",
     "Answer": "Öncelikle MP Launcher'ı rar'dan klasöre ayıklayın. Ardından bilgisayarınızın Virüs ve Tehdit Koruması Ayarları kısmının en altında bulunan \"Dışlamalar\" sekmesine gidin ve ayıklanmış olan klasörü seçip, dışlamalara ekleyin. İşlemi tamamladıktan sonra MP Launcher'a yeniden giriş yapın. Sorununuz çözülmüş olacaktır.",
