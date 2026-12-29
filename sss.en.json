@@ -1,0 +1,113 @@
+[
+  {
+    "Id": 1,
+    "Question": "My mods disappear from Mod Manager and I have to install everything again.",
+    "Answer": "This is not an error. The MP26 files are encrypted, so you can't see the mods if you open Mod Manager yourself. Open it by clicking \"Start game\" in the Mellivora Launcher and your mods will be there. Each time, just move your mods to the right side and start the game.",
+    "Images": []
+  },
+  {
+    "Id": 2,
+    "Question": "Kits, squads and faces are wrong. What should I do?",
+    "Answer": "Make sure you have loaded the squad file. Load the squads again and save. (For a detailed walkthrough, watch the setup video on the Mellivora Patch YouTube channel.) If you loaded the squad file but still can't see it in the game, please contact our support team.",
+    "Images": []
+  },
+  {
+    "Id": 3,
+    "Question": "My mod has a yellow exclamation mark. What should I do?",
+    "Answer": "A yellow exclamation mark means the mod isn't made for the current game version. Face and graphics mods work with every version, but for any other mod you need to download its latest version. If the mod with the mark is MP26, wait for us to release a version that supports the new update. If we already have, download it from the launcher.",
+    "Images": []
+  },
+  {
+    "Id": 4,
+    "Question": "Does Cheat Table work with MP26?",
+    "Answer": "Yes. Download the latest versions of Live Editor and Cheat Table. Open Live Editor first, then Cheat Table. If you open Cheat Table without Live Editor, you'll get an error and the game will close.",
+    "Images": []
+  },
+  {
+    "Id": 5,
+    "Question": "Do I always have to play the patch offline? Can't I play online?",
+    "Answer": "You should play the patch offline. Otherwise, game updates can break it. Playing online with the patch may also get your EA account banned. If you want to play online (and you're not using an offline activation account), delete \"-dataPath FIFAModData\" from the launch options on the platform where you bought the game (Steam/EA App), then start the game normally.",
+    "Images": []
+  },
+  {
+    "Id": 6,
+    "Question": "Does a patch update affect my existing career? Do I get the updates in it, or will it be deleted?",
+    "Answer": "You can keep playing the same career after an update, as long as your career files aren't damaged or deleted. New faces, new transfers and squad updates are not added to an existing career. All other updates are.",
+    "Images": []
+  },
+  {
+    "Id": 7,
+    "Question": "I get the warning \"This code has been used on another computer.\" What should I do?",
+    "Answer": "Open cmd, type ipconfig/all, then copy the results and email them to fifamellivorapatch@outlook.com with a short description of your problem. After sending the email, contact our staff.",
+    "Images": []
+  },
+  {
+    "Id": 8,
+    "Question": "I got a new computer and can't sign in with my code. What should I do?",
+    "Answer": "As we state before purchase, each code works on one computer only. To use the patch on a new or different computer, you need to buy it again.",
+    "Images": []
+  },
+  {
+    "Id": 9,
+    "Question": "I changed my motherboard and can't sign in with my code. What should I do?",
+    "Answer": "Complete the payment at https://www.shopier.com/26788697 and then follow the steps under the question \"I get the warning 'This code has been used on another computer.'\"",
+    "Images": []
+  },
+  {
+    "Id": 10,
+    "Question": "I lost my code. What should I do?",
+    "Answer": "Complete the payment at https://www.shopier.com/26788697 and then submit a request at https://mellivoranetwork.com/FIFA/LosedCode/Index",
+    "Images": []
+  },
+  {
+    "Id": 11,
+    "Question": "I installed the mod as described, but the game starts without it and MP26 isn't active. What should I do?",
+    "Answer": "1- Make sure you added -dataPath FIFAModData to the FC 26 launch options on the platform where you bought the game.\n2- Make sure you have the latest version of Live Editor and that it is running.\nIf you're sure both steps are done correctly, go to the game folder, right-click FC26.exe and open Properties. Untick \"Read-only\" at the bottom, then go to the Compatibility tab and untick \"Run this program as an administrator\". It should look like the attached images.",
+    "Images": [
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/image.png?raw=true",
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/image2.png?raw=true"
+    ]
+  },
+  {
+    "Id": 17,
+    "Question": "MP27 (FC 27) starts without mods and the MP27 screen doesn't appear. I bought the game on Epic Games. What should I do?",
+    "Answer": "The mod parameter has to be added in the EA app, not in Epic.\n1- Close the game. In the EA app, go to Library > FC 27 > Advanced launch options, type -dataPath FIFAModData and save.\n2- Close the EA app completely from its icon at the bottom right of your screen and open it again. Sign in online and leave it open.\n3- Start the game with \"Start mod\" in the MP Launcher, not from Epic.\nIf you want to play online without mods, first delete the code you added in the EA app.",
+    "Images": []
+  },
+  {
+    "Id": 12,
+    "Question": "MP26 and my other MP mods don't show up in the MP Launcher library. What should I do?",
+    "Answer": "First, extract the MP Launcher from the rar into a folder. Then open Virus & threat protection settings on your computer, go to \"Exclusions\" at the very bottom, and add the extracted folder. After that, sign in to the MP Launcher again. This should solve the problem.",
+    "Images": []
+  },
+  {
+    "Id": 13,
+    "Question": "The game crashes when I open the women's teams section. Why?",
+    "Answer": "Women's teams and leagues aren't active in our mod, so the crash is expected. They can't be used, so please don't open that section.",
+    "Images": []
+  },
+  {
+    "Id": 14,
+    "Question": "Live Editor shows a 'Failed' error when I start the game. What should I do?",
+    "Answer": "First, as shown in the images, open the Troubleshooter in the Mellivora Launcher and click \"Remove completely\" next to \"Remove Live Editor\". Then go to Library - MP26 in the launcher, click \"View content\" and download Live Editor. Finally, follow the steps in the MP26 LIVE EDITOR SETUP video: https://youtu.be/Bsjc02FLq6I",
+    "Images": [
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/launcherimage1.png?raw=true",
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/launcherimage2.png?raw=true",
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/launcherimage3.png?raw=true"
+    ]
+  },
+  {
+    "Id": 15,
+    "Question": "I installed the mod as described, but I can't see the lower league teams in career mode. What should I do?",
+    "Answer": "Make sure you installed the squad file as described. If you did, follow the steps in the MP26 LIVE EDITOR SETUP video and start the mod the way it's shown there: https://youtu.be/Bsjc02FLq6I This should solve the problem.",
+    "Images": []
+  },
+  {
+    "Id": 16,
+    "Question": "I get the \"Crash Report Handler / unexpected error\" shown in the image when starting the game. What should I do?",
+    "Answer": "The cryptbase.dll file in the game folder causes this problem. Delete cryptbase.dll from the folder where the game is installed. The game will then start normally and the crash error will be gone.",
+    "Images": [
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/crashreport.png?raw=true"
+    ]
+  }
+]
