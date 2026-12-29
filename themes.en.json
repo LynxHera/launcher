@@ -1,0 +1,87 @@
+[
+  {
+    "Id": "mellivora_classic",
+    "Name": "Mellivora Classic",
+    "Description": "The original graphite theme with white touches."
+  },
+  {
+    "Id": "fb_gradient",
+    "Name": "FB: Yellow Canary (G)",
+    "Description": "An energetic gradient from navy to yellow."
+  },
+  {
+    "Id": "fb_flat",
+    "Name": "FB: Yellow Canary (P)",
+    "Description": "Fenerbahçe's colours at their simplest."
+  },
+  {
+    "Id": "bjk_gradient",
+    "Name": "BJK: Black Eagle (G)",
+    "Description": "A noble black and white gradient."
+  },
+  {
+    "Id": "bjk_flat",
+    "Name": "BJK: Black Eagle (P)",
+    "Description": "Solid black and white, true to Beşiktaş."
+  },
+  {
+    "Id": "gs_gradient",
+    "Name": "GS: Golden Lion (G)",
+    "Description": "A fiery yellow and red gradient."
+  },
+  {
+    "Id": "gs_flat",
+    "Name": "GS: Golden Lion (P)",
+    "Description": "Galatasaray's legendary yellow and red."
+  },
+  {
+    "Id": "ts_gradient",
+    "Name": "TS: Claret Blue (G)",
+    "Description": "A claret and blue gradient, wild as the Black Sea."
+  },
+  {
+    "Id": "ts_flat",
+    "Name": "TS: Claret Blue (P)",
+    "Description": "Trabzonspor's classic claret and blue."
+  },
+  {
+    "Id": "cyber_gradient",
+    "Name": "Neon Future (G)",
+    "Description": "Cyberpunk-style neon gradients."
+  },
+  {
+    "Id": "luxury_gold_gradient",
+    "Name": "Golden Luxury (G)",
+    "Description": "A rich gradient of black and gold."
+  },
+  {
+    "Id": "forest_gradient",
+    "Name": "Amazon Spirit (G)",
+    "Description": "Nature's deepest green gradients."
+  },
+  {
+    "Id": "sunset_gradient",
+    "Name": "Sunset (G)",
+    "Description": "A gradient of orange and deep red."
+  },
+  {
+    "Id": "sakura_flat",
+    "Name": "Sakura Pink (P)",
+    "Description": "Light and simple, like cherry blossom."
+  },
+  {
+    "Id": "paper_flat",
+    "Name": "Vintage Paper (P)",
+    "Description": "Calm and simple, like a page from an old book."
+  },
+  {
+    "Id": "soft_rose_flat",
+    "Name": "Soft Rose (P)",
+    "Description": "Dusty rose tones at their most elegant."
+  },
+  {
+    "Id": "amoled_purity",
+    "Name": "AMOLED Pure",
+    "Description": "Crystal white on a completely black background."
+  }
+]
