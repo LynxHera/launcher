@@ -1,0 +1,87 @@
+[
+  {
+    "Id": "mellivora_classic",
+    "Name": "Mellivora Classic",
+    "Description": "Das originale Graphit-Design mit weißen Akzenten."
+  },
+  {
+    "Id": "fb_gradient",
+    "Name": "FB: Gelber Kanarienvogel (V)",
+    "Description": "Ein lebendiger Verlauf von Marineblau zu Gelb."
+  },
+  {
+    "Id": "fb_flat",
+    "Name": "FB: Gelber Kanarienvogel (S)",
+    "Description": "Die Farben von Fenerbahçe, ganz schlicht."
+  },
+  {
+    "Id": "bjk_gradient",
+    "Name": "BJK: Schwarzer Adler (V)",
+    "Description": "Ein edler Verlauf aus Schwarz und Weiß."
+  },
+  {
+    "Id": "bjk_flat",
+    "Name": "BJK: Schwarzer Adler (S)",
+    "Description": "Schlichtes Schwarz-Weiß im Stil von Beşiktaş."
+  },
+  {
+    "Id": "gs_gradient",
+    "Name": "GS: Goldener Löwe (V)",
+    "Description": "Ein feuriger Verlauf aus Gelb und Rot."
+  },
+  {
+    "Id": "gs_flat",
+    "Name": "GS: Goldener Löwe (S)",
+    "Description": "Das legendäre Gelb-Rot von Galatasaray."
+  },
+  {
+    "Id": "ts_gradient",
+    "Name": "TS: Bordeaux-Blau (V)",
+    "Description": "Ein Verlauf aus Bordeaux und Blau, wild wie das Schwarze Meer."
+  },
+  {
+    "Id": "ts_flat",
+    "Name": "TS: Bordeaux-Blau (S)",
+    "Description": "Das klassische Bordeaux-Blau von Trabzonspor."
+  },
+  {
+    "Id": "cyber_gradient",
+    "Name": "Neon-Zukunft (V)",
+    "Description": "Neon-Verläufe im Cyberpunk-Stil."
+  },
+  {
+    "Id": "luxury_gold_gradient",
+    "Name": "Goldener Luxus (V)",
+    "Description": "Ein edler Verlauf aus Schwarz und Gold."
+  },
+  {
+    "Id": "forest_gradient",
+    "Name": "Geist des Amazonas (V)",
+    "Description": "Die tiefsten Grüntöne der Natur."
+  },
+  {
+    "Id": "sunset_gradient",
+    "Name": "Sonnenuntergang (V)",
+    "Description": "Ein Verlauf aus Orange und tiefem Rot."
+  },
+  {
+    "Id": "sakura_flat",
+    "Name": "Sakura-Rosa (S)",
+    "Description": "Leicht und schlicht wie Kirschblüten."
+  },
+  {
+    "Id": "paper_flat",
+    "Name": "Vintage-Papier (S)",
+    "Description": "Ruhig und schlicht wie die Seite eines alten Buches."
+  },
+  {
+    "Id": "soft_rose_flat",
+    "Name": "Sanfte Rose (S)",
+    "Description": "Altrosa von seiner elegantesten Seite."
+  },
+  {
+    "Id": "amoled_purity",
+    "Name": "AMOLED Pur",
+    "Description": "Kristallweiß auf komplett schwarzem Hintergrund."
+  }
+]
