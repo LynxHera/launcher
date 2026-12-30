@@ -1,0 +1,113 @@
+[
+  {
+    "Id": 1,
+    "Question": "Mis mods desaparecen de Mod Manager y tengo que instalar todo de nuevo.",
+    "Answer": "No es un error. Los archivos de MP26 están cifrados, por eso no ves los mods si abres Mod Manager por tu cuenta. Ábrelo con \"Iniciar juego\" en Mellivora Launcher y tus mods estarán ahí. Cada vez, solo tienes que pasar los mods al lado derecho e iniciar el juego.",
+    "Images": []
+  },
+  {
+    "Id": 2,
+    "Question": "Los uniformes, las plantillas y las caras están mal. ¿Qué hago?",
+    "Answer": "Asegúrate de haber cargado el archivo de plantillas. Carga las plantillas de nuevo y guarda. (Para verlo paso a paso, mira el video de instalación en el canal de YouTube de Mellivora Patch.) Si cargaste el archivo de plantillas y aun así no lo ves en el juego, contacta con nuestro equipo de soporte.",
+    "Images": []
+  },
+  {
+    "Id": 3,
+    "Question": "Mi mod tiene un signo de exclamación amarillo. ¿Qué hago?",
+    "Answer": "El signo de exclamación amarillo significa que el mod no está hecho para la versión actual del juego. Los mods de caras y gráficos funcionan con todas las versiones, pero para cualquier otro mod tienes que descargar su última versión. Si el mod con el signo es MP26, espera a que publiquemos una versión compatible con la nueva actualización. Si ya la publicamos, descárgala desde el launcher.",
+    "Images": []
+  },
+  {
+    "Id": 4,
+    "Question": "¿Funciona Cheat Table con MP26?",
+    "Answer": "Sí. Descarga las últimas versiones de Live Editor y Cheat Table. Abre primero Live Editor y después Cheat Table. Si abres Cheat Table sin Live Editor, verás un error y el juego se cerrará.",
+    "Images": []
+  },
+  {
+    "Id": 5,
+    "Question": "¿Siempre tengo que jugar al parche sin conexión? ¿No puedo jugar en línea?",
+    "Answer": "Debes jugar al parche sin conexión. Si no, las actualizaciones del juego pueden romperlo. Además, jugar en línea con el parche puede hacer que suspendan tu cuenta de EA. Si quieres jugar en línea (y no usas una cuenta de activación sin conexión), borra \"-dataPath FIFAModData\" de las opciones de lanzamiento en la plataforma donde compraste el juego (Steam/EA App) e inicia el juego con normalidad.",
+    "Images": []
+  },
+  {
+    "Id": 6,
+    "Question": "¿Una actualización del parche afecta a mi carrera? ¿Recibo las novedades o se borra?",
+    "Answer": "Puedes seguir jugando la misma carrera después de una actualización, siempre que tus archivos de carrera no estén dañados ni borrados. Las caras nuevas, los fichajes nuevos y las actualizaciones de plantillas no se añaden a una carrera ya empezada. Todo lo demás, sí.",
+    "Images": []
+  },
+  {
+    "Id": 7,
+    "Question": "Me sale el aviso \"Este código se ha usado en otro ordenador\". ¿Qué hago?",
+    "Answer": "Abre cmd, escribe ipconfig/all, copia el resultado y envíalo por correo a fifamellivorapatch@outlook.com con una breve descripción de tu problema. Después de enviar el correo, contacta con nuestro equipo.",
+    "Images": []
+  },
+  {
+    "Id": 8,
+    "Question": "Tengo un ordenador nuevo y no puedo iniciar sesión con mi código. ¿Qué hago?",
+    "Answer": "Como indicamos antes de la compra, cada código funciona en un solo ordenador. Para usar el parche en un ordenador nuevo o distinto, tienes que comprarlo otra vez.",
+    "Images": []
+  },
+  {
+    "Id": 9,
+    "Question": "Cambié la placa base y no puedo iniciar sesión con mi código. ¿Qué hago?",
+    "Answer": "Haz el pago en https://www.shopier.com/26788697 y después sigue los pasos de la pregunta \"Me sale el aviso 'Este código se ha usado en otro ordenador'\".",
+    "Images": []
+  },
+  {
+    "Id": 10,
+    "Question": "Perdí mi código. ¿Qué hago?",
+    "Answer": "Haz el pago en https://www.shopier.com/26788697 y después envía una solicitud en https://mellivoranetwork.com/FIFA/LosedCode/Index",
+    "Images": []
+  },
+  {
+    "Id": 11,
+    "Question": "Instalé el mod como se indica, pero el juego se inicia sin él y MP26 no está activo. ¿Qué hago?",
+    "Answer": "1- Asegúrate de haber añadido -dataPath FIFAModData a las opciones de lanzamiento de FC 26 en la plataforma donde compraste el juego.\n2- Asegúrate de tener la última versión de Live Editor y de que esté abierto.\nSi estás seguro de que ambos pasos están bien, ve a la carpeta del juego, haz clic derecho en FC26.exe y abre Propiedades. Desmarca \"Solo lectura\" abajo, ve a la pestaña Compatibilidad y desmarca \"Ejecutar este programa como administrador\". Debe quedar como en las imágenes adjuntas.",
+    "Images": [
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/image.png?raw=true",
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/image2.png?raw=true"
+    ]
+  },
+  {
+    "Id": 17,
+    "Question": "MP27 (FC 27) se inicia sin mods y no aparece la pantalla de MP27. Compré el juego en Epic Games. ¿Qué hago?",
+    "Answer": "El parámetro del mod se tiene que añadir en la EA app, no en Epic.\n1- Cierra el juego. En la EA app, ve a Biblioteca > FC 27 > Opciones de lanzamiento avanzadas, escribe -dataPath FIFAModData y guarda.\n2- Cierra la EA app del todo desde su icono abajo a la derecha de la pantalla y ábrela de nuevo. Inicia sesión en línea y déjala abierta.\n3- Inicia el juego con \"Iniciar mod\" en MP Launcher, no desde Epic.\nSi quieres jugar en línea sin mods, borra primero el código que añadiste en la EA app.",
+    "Images": []
+  },
+  {
+    "Id": 12,
+    "Question": "MP26 y mis otros mods de MP no aparecen en la biblioteca de MP Launcher. ¿Qué hago?",
+    "Answer": "Primero, extrae MP Launcher del rar en una carpeta. Después abre en tu ordenador la configuración de Protección contra virus y amenazas, ve a \"Exclusiones\", abajo del todo, y añade la carpeta extraída. Luego vuelve a iniciar sesión en MP Launcher. Esto debería resolver el problema.",
+    "Images": []
+  },
+  {
+    "Id": 13,
+    "Question": "El juego se cierra cuando abro la sección de equipos femeninos. ¿Por qué?",
+    "Answer": "Los equipos y ligas femeninos no están activos en nuestro mod, así que es normal que el juego se cierre. No se pueden usar, por eso te pedimos que no abras esa sección.",
+    "Images": []
+  },
+  {
+    "Id": 14,
+    "Question": "Live Editor muestra el error 'Failed' al iniciar el juego. ¿Qué hago?",
+    "Answer": "Primero, como se ve en las imágenes, abre el Solucionador en Mellivora Launcher y haz clic en \"Quitar del todo\" junto a \"Quitar Live Editor\". Después ve en el launcher a Biblioteca - MP26, haz clic en \"Ver contenido\" y descarga Live Editor. Por último, sigue los pasos del video MP26 LIVE EDITOR KURULUMU: https://youtu.be/Bsjc02FLq6I",
+    "Images": [
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/launcherimage1.png?raw=true",
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/launcherimage2.png?raw=true",
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/launcherimage3.png?raw=true"
+    ]
+  },
+  {
+    "Id": 15,
+    "Question": "Instalé el mod como se indica, pero no veo los equipos de las ligas inferiores en el modo carrera. ¿Qué hago?",
+    "Answer": "Asegúrate de haber instalado el archivo de plantillas como se indica. Si lo hiciste, sigue los pasos del video MP26 LIVE EDITOR KURULUMU e inicia el mod como se muestra ahí: https://youtu.be/Bsjc02FLq6I Esto debería resolver el problema.",
+    "Images": []
+  },
+  {
+    "Id": 16,
+    "Question": "Al iniciar el juego me sale el error \"Crash Report Handler / error inesperado\" de la imagen. ¿Qué hago?",
+    "Answer": "El archivo cryptbase.dll de la carpeta del juego causa este problema. Borra cryptbase.dll de la carpeta donde está instalado el juego. Después el juego se iniciará con normalidad y el error desaparecerá.",
+    "Images": [
+      "https://github.com/LynxHera/launcher/blob/main/kurulumimages/crashreport.png?raw=true"
+    ]
+  }
+]
