@@ -1,0 +1,87 @@
+[
+  {
+    "Id": "mellivora_classic",
+    "Name": "Mellivora Classic",
+    "Description": "El tema grafito original con toques blancos."
+  },
+  {
+    "Id": "fb_gradient",
+    "Name": "FB: Canario amarillo (D)",
+    "Description": "Un degradado lleno de energía, de azul marino a amarillo."
+  },
+  {
+    "Id": "fb_flat",
+    "Name": "FB: Canario amarillo (L)",
+    "Description": "Los colores del Fenerbahçe en su forma más simple."
+  },
+  {
+    "Id": "bjk_gradient",
+    "Name": "BJK: Águila negra (D)",
+    "Description": "Un elegante degradado en blanco y negro."
+  },
+  {
+    "Id": "bjk_flat",
+    "Name": "BJK: Águila negra (L)",
+    "Description": "Blanco y negro puros, fieles al Beşiktaş."
+  },
+  {
+    "Id": "gs_gradient",
+    "Name": "GS: León dorado (D)",
+    "Description": "Un degradado ardiente de amarillo y rojo."
+  },
+  {
+    "Id": "gs_flat",
+    "Name": "GS: León dorado (L)",
+    "Description": "El legendario amarillo y rojo del Galatasaray."
+  },
+  {
+    "Id": "ts_gradient",
+    "Name": "TS: Granate y azul (D)",
+    "Description": "Un degradado granate y azul, salvaje como el mar Negro."
+  },
+  {
+    "Id": "ts_flat",
+    "Name": "TS: Granate y azul (L)",
+    "Description": "El clásico granate y azul del Trabzonspor."
+  },
+  {
+    "Id": "cyber_gradient",
+    "Name": "Futuro neón (D)",
+    "Description": "Degradados de neón al estilo cyberpunk."
+  },
+  {
+    "Id": "luxury_gold_gradient",
+    "Name": "Lujo dorado (D)",
+    "Description": "Un rico degradado de negro y dorado."
+  },
+  {
+    "Id": "forest_gradient",
+    "Name": "Espíritu amazónico (D)",
+    "Description": "Los degradados verdes más profundos de la naturaleza."
+  },
+  {
+    "Id": "sunset_gradient",
+    "Name": "Atardecer (D)",
+    "Description": "Un degradado de naranja y rojo intenso."
+  },
+  {
+    "Id": "sakura_flat",
+    "Name": "Rosa sakura (L)",
+    "Description": "Ligero y simple, como la flor del cerezo."
+  },
+  {
+    "Id": "paper_flat",
+    "Name": "Papel antiguo (L)",
+    "Description": "Tranquilo y simple, como la página de un libro viejo."
+  },
+  {
+    "Id": "soft_rose_flat",
+    "Name": "Rosa suave (L)",
+    "Description": "Tonos rosa empolvado en su versión más elegante."
+  },
+  {
+    "Id": "amoled_purity",
+    "Name": "AMOLED puro",
+    "Description": "Blanco cristal sobre un fondo completamente negro."
+  }
+]
